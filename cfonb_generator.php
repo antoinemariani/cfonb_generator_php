@@ -136,7 +136,8 @@ class GenerateCfonbCommand extends Command
     {
         $client = HttpClient::create();
         try {
-            $response = $client->request('POST', 'https://bq-api-fulll.fulll.house/api/v1/imports/cfonb120s.json', [
+            // Insert your endpoint & API settings here in case you need to test the HTTP requests directly from terminal
+            $response = $client->request('POST', 'https://link/to/your/testing/api/cfonb120s.json', [
                 'body' => fopen($filePath, 'r'),
             ]);
             $io->note('Réponse API : ' . $response->getContent(false));
